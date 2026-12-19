@@ -1,0 +1,31 @@
+path,label,source_group,source_file,start_s,end_s,duration_s,frames,fps
+data/raw_videos/Block/block_06_01.mp4,Block,S06,🔥고려🔥 #품새 #고려 #태권도 #옆차기 #국기원 #안양.mp4,30.02,30.98,0.966667,29,30/1
+data/raw_videos/Block/block_06_02.mp4,Block,S06,🔥고려🔥 #품새 #고려 #태권도 #옆차기 #국기원 #안양.mp4,36.79,37.58,0.800000,24,30/1
+data/raw_videos/Block/block_07_01.mp4,Block,S07,고려품새.mp4,48.78,49.96,1.208333,29,24/1
+data/raw_videos/Block/block_07_02.mp4,Block,S07,고려품새.mp4,60.46,61.72,1.250000,30,24/1
+data/raw_videos/Block/block_08_01.mp4,Block,S08,태권도품새 고려( Taekwondo 跆拳道 ).mp4,40.66,41.68,1.034367,31,30000/1001
+data/raw_videos/Block/block_08_02.mp4,Block,S08,태권도품새 고려( Taekwondo 跆拳道 ).mp4,47.65,48.53,0.867533,26,30000/1001
+data/raw_videos/Block/block_09_01.mp4,Block,S09,#3분태권도 - 유품자품새 고려_금강_태백 (뒤).mp4,38.06,39.03,1.001000,30,30000/1001
+data/raw_videos/Block/block_09_02.mp4,Block,S09,#3분태권도 - 유품자품새 고려_금강_태백 (뒤).mp4,45.23,46.21,1.001000,30,30000/1001
+data/raw_videos/Block/block_10_01.mp4,Block,S10,KORYO - ILYEO 고려 - 일여 유단자 품새 모음.mp4,28.61,29.43,0.833333,50,60/1
+data/raw_videos/Block/block_10_02.mp4,Block,S10,KORYO - ILYEO 고려 - 일여 유단자 품새 모음.mp4,35.43,36.37,0.950000,57,60/1
+data/raw_videos/Kick/kick_06_01.mp4,Kick,S06,🔥고려🔥 #품새 #고려 #태권도 #옆차기 #국기원 #안양.mp4,10.74,12.4,1.633333,49,30/1
+data/raw_videos/Kick/kick_06_02.mp4,Kick,S06,🔥고려🔥 #품새 #고려 #태권도 #옆차기 #국기원 #안양.mp4,15.44,17.18,1.733333,52,30/1
+data/raw_videos/Kick/kick_07_01.mp4,Kick,S07,고려품새.mp4,15.03,16.97,1.958333,47,24/1
+data/raw_videos/Kick/kick_07_02.mp4,Kick,S07,고려품새.mp4,23.17,25.18,2.000000,48,24/1
+data/raw_videos/Kick/kick_08_01.mp4,Kick,S08,태권도품새 고려( Taekwondo 跆拳道 ).mp4,21.61,23.32,1.735067,52,30000/1001
+data/raw_videos/Kick/kick_08_02.mp4,Kick,S08,태권도품새 고려( Taekwondo 跆拳道 ).mp4,26.46,28.19,1.701700,51,30000/1001
+data/raw_videos/Kick/kick_09_01.mp4,Kick,S09,#3분태권도 - 유품자품새 고려_금강_태백 (뒤).mp4,16.14,17.99,1.868533,56,30000/1001
+data/raw_videos/Kick/kick_09_02.mp4,Kick,S09,#3분태권도 - 유품자품새 고려_금강_태백 (뒤).mp4,21.93,23.62,1.668333,50,30000/1001
+data/raw_videos/Kick/kick_10_01.mp4,Kick,S10,KORYO - ILYEO 고려 - 일여 유단자 품새 모음.mp4,7.38,9.13,1.750000,105,60/1
+data/raw_videos/Kick/kick_10_02.mp4,Kick,S10,KORYO - ILYEO 고려 - 일여 유단자 품새 모음.mp4,12.46,14.24,1.783333,107,60/1
+data/raw_videos/Punch/punch_06_01.mp4,Punch,S06,🔥고려🔥 #품새 #고려 #태권도 #옆차기 #국기원 #안양.mp4,30.98,31.76,0.766667,23,30/1
+data/raw_videos/Punch/punch_06_02.mp4,Punch,S06,🔥고려🔥 #품새 #고려 #태권도 #옆차기 #국기원 #안양.mp4,37.58,38.34,0.733333,22,30/1
+data/raw_videos/Punch/punch_07_01.mp4,Punch,S07,고려품새.mp4,49.96,50.97,1.000000,24,24/1
+data/raw_videos/Punch/punch_07_02.mp4,Punch,S07,고려품새.mp4,61.84,62.84,0.958333,23,24/1
+data/raw_videos/Punch/punch_08_01.mp4,Punch,S08,태권도품새 고려( Taekwondo 跆拳道 ).mp4,41.68,42.58,0.867533,26,30000/1001
+data/raw_videos/Punch/punch_08_02.mp4,Punch,S08,태권도품새 고려( Taekwondo 跆拳道 ).mp4,48.53,49.38,0.834167,25,30000/1001
+data/raw_videos/Punch/punch_09_01.mp4,Punch,S09,#3분태권도 - 유품자품새 고려_금강_태백 (뒤).mp4,39.03,39.91,0.900900,27,30000/1001
+data/raw_videos/Punch/punch_09_02.mp4,Punch,S09,#3분태권도 - 유품자품새 고려_금강_태백 (뒤).mp4,46.21,47.09,0.900900,27,30000/1001
+data/raw_videos/Punch/punch_10_01.mp4,Punch,S10,KORYO - ILYEO 고려 - 일여 유단자 품새 모음.mp4,29.43,30.21,0.783333,47,60/1
+data/raw_videos/Punch/punch_10_02.mp4,Punch,S10,KORYO - ILYEO 고려 - 일여 유단자 품새 모음.mp4,36.37,37.16,0.783333,47,60/1
