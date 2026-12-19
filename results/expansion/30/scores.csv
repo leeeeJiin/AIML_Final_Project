@@ -1,0 +1,4 @@
+﻿train,validation,model,correct,total,accuracy,block_as_punch,punch_as_block
+24,original,MLP,24,30,0.8,4,2
+24,original,LSTM,19,30,0.6333333333333333,4,2
+24,original,LSTM_flip,19,30,0.6333333333333333,3,2
